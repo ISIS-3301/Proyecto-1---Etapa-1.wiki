@@ -4,7 +4,7 @@
 * [Algoritmo 1](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/blob/main/Proyecto1%20-%20SVC.ipynb)
 * [Algoritmo 2 -  Diego Ortiz](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/blob/main/Naivr_Bayes.ipynb)
 * Algoritmo 3
-* CSV Datos de entrenamiento
+* [CSV Datos de entrenamiento](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/files/14899348/tipo2_entrenamiento_estudiantes.csv)
 * [CSV Datos partición](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/files/14899332/resultados.csv)
 * Presentación
 * Video
