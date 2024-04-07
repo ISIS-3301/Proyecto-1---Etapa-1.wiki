@@ -2,7 +2,7 @@
 
 * Documento
 * [Algoritmo 1](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/blob/main/Naivr_Bayes.ipynb)
-* Algoritmo 2
+* [Algoritmo 2](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/blob/main/Proyecto1%20-%20SVC.ipynb)
 * Algoritmo 3
 * CSV Datos de entrenamiento
 * [CSV Datos partición](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/files/14899332/resultados.csv)
