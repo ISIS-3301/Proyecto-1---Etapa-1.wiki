@@ -1,6 +1,5 @@
 # Entregables etapa 1:
-
-* Documento
+* [Informe Proyecto 1 - Etapa 1.pdf](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/files/14899693/Informe.Proyecto.1.-.Etapa.1.pdf)
 * [Algoritmo 1 - Carlos Muñoz](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/blob/main/Proyecto1%20-%20SVC.ipynb)
 * [Algoritmo 2 - Diego Ortiz](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/blob/main/Naivr_Bayes.ipynb)
 * [Algoritmo 3 - Santiago Paez](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/blob/main/Proyecto1Texto.ipynb)
