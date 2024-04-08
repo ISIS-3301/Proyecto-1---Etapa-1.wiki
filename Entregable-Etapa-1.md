@@ -7,4 +7,4 @@
 * [CSV Datos de entrenamiento](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/files/14899348/tipo2_entrenamiento_estudiantes.csv)
 * [CSV Datos partición](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/files/14899332/resultados.csv)
 * [Presentación ](https://github.com/ISIS-3301/Proyecto-1---Etapa-1/files/14899607/Tendencias.en.Turismo.pdf)
-* Video
+* [Video](https://youtu.be/UdqLv4woJPk)
